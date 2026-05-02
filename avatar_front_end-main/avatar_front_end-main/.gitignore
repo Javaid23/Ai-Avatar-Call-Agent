@@ -1,0 +1,72 @@
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+.env.example
+
+# Dependencies
+node_modules/
+pnpm-lock.yaml
+yarn.lock
+package-lock.json
+.pnpm-store/
+
+# Next.js
+.next/
+out/
+.turbo/
+.turbopack/
+
+# Build artifacts
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Cache
+.eslintcache
+.next/cache
+.turbo/
+
+# Testing
+coverage/
+.nyc_output/
+*.lcov
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Temporary
+tmp/
+temp/
+*.tmp
+*.bak
+
+# Editor temporary files
+*.*~
+*.swp
+*.swo
+*~
+.project
+.classpath

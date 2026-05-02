@@ -1,0 +1,108 @@
+# Proprietary License
+
+## Copyright & Ownership
+
+All files and source code in this repository, except where otherwise noted, are the intellectual property of **Thanh-Y Nguyen** © 2025.
+
+**Author/Copyright Holder:** Thanh-Y Nguyen
+
+## License Grant
+
+This license grants you LIMITED, NON-EXCLUSIVE rights to use this software under the following conditions:
+
+### ✅ You MAY:
+- Use this software for **personal, private, or educational purposes**
+- Run this software on your own systems
+- Read, study, and learn from the source code
+- Modify the software for your own private use
+- Share access within a closed organization (with explicit permission)
+
+### ❌ You MAY NOT:
+- **Publish, distribute, or share this code** publicly (including on GitHub) without written permission
+- **Commercialize, resell, or profitably derive revenue** from this software
+- **Republish, repackage, or rebrand** this software as your own
+- **Remove or modify copyright notices** in the source code
+- Create competing products based on this codebase
+- Use this in any way that violates applicable laws
+
+## Third-Party Components
+
+### Open Source Dependencies
+This project incorporates open source software with separate license terms:
+
+**Backend (Python)**
+- **LiveKit Agents SDK** – Apache 2.0 License
+- **OpenAI Python SDK** – MIT License
+- **python-dotenv** – BSD License
+- **Other dependencies** – See individual package licenses (pip show <package>)
+
+**Frontend (JavaScript/TypeScript)**
+- **Next.js** – MIT License
+- **React** – MIT License
+- **Tailwind CSS** – MIT License
+- **Radix UI** – MIT License
+- **TypeScript** – Apache 2.0 License
+- **Other dependencies** – See individual package licenses (npm info <package>)
+
+### Beyond Presence & LiveKit Services
+- **Beyond Presence Avatar SDK** – Subject to Beyond Presence Terms of Service
+- **LiveKit Server** – Apache 2.0 License (self-hosted) / LiveKit Cloud Terms of Service
+
+### Third-Party Services
+- **OpenAI API** – OpenAI Terms of Service
+- **Gmail SMTP** – Google Terms of Service
+- **Microsoft Active Directory** (if used) – Microsoft Terms of Service
+
+## Disclaimer
+
+**AS-IS WITHOUT WARRANTY**
+
+This software is provided "AS IS" without warranty of any kind, either express or implied, including but not limited to warranties of merchantability, fitness for a particular purpose, or non-infringement.
+
+The author shall not be liable for any damages, including but not limited to:
+- Direct or indirect damages
+- Lost profits or revenue
+- Data loss
+- System failures
+- Third-party claims
+
+## Termination
+
+This license is effective until terminated. Your rights will terminate automatically without notice if you:
+- Breach any provision of this license
+- Use the software for commercial purposes
+- Distribute or publish the code without permission
+
+Upon termination, you must:
+- Cease all use of the software
+- Destroy all copies in your possession
+- Remove any public distributions
+
+## Modifications to License
+
+The copyright holder reserves the right to change these terms at any time. Continued use after notification constitutes acceptance of the new terms.
+
+## Contact & Permissions
+
+For inquiries about:
+- **Commercial licensing** – Contact: [Your Email]
+- **Redistribution/publication** – Contact: [Your Email]
+- **Custom terms** – Contact: [Your Email]
+
+---
+
+**Version:** 1.0  
+**Effective Date:** May 2026  
+**Last Updated:** May 3, 2026
+
+---
+
+## Acknowledgments
+
+This project demonstrates integration with:
+- LiveKit for real-time communication
+- OpenAI for AI/LLM capabilities
+- Beyond Presence for avatar rendering
+- Open source community tools and libraries
+
+For license compliance, always check the LICENSE files in individual dependencies and third-party service terms.
